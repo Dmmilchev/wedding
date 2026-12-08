@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="bg" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Вихра и Деян · 29 август 2027</title>
+  <meta name="description" content="Нашата сватба в Камен бряг: програма, място, настаняване и потвърждение." />
+  <meta name="theme-color" content="#b4b535" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Nunito:wght@400;600;700&family=Cormorant+Garamond:wght@400;500&display=swap&subset=cyrillic" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ МЕНЮ ============ -->
+  <header class="nav" id="nav">
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="menu" aria-label="Отвори менюто">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <nav class="menu" id="menu" aria-hidden="true">
+    <ul>
+      <li><a href="#top">Начало</a></li>
+      <li><a href="#schedule">Програма</a></li>
+      <li><a href="#dresscode">Дрескод</a></li>
+      <li><a href="#place">Мястото</a></li>
+      <li><a href="#stay">Настаняване</a></li>
+      <li><a href="#rsvp" class="menu__cta">Ще дойдеш ли?</a></li>
+    </ul>
+  </nav>
+
+  <!-- Цялата страница е „пощенска марка“ като поканата -->
+  <div class="stamp">
+    <div class="paper">
+
+      <main>
+
+        <!-- ============ НАЧАЛО ============ -->
+        <section class="hero" id="top">
+          <p class="hero__pre">Сватбата на</p>
+          <h1 class="hero__names">Вихра <span>и</span> Деян</h1>
+
+          <p class="hero__poem">
+            <span>Преди три години на Камен бряг закрачихме през живота хванати за ръце.</span>
+            <span>Заедно!</span>
+            <span>Сега, отново тук, искаме да си обещаем, че никога няма да се пуснем!</span>
+          </p>
+
+          <span class="bloom" aria-hidden="true"></span>
+
+          <p class="hero__invite">Каним ви на нашата сватба</p>
+          <div class="datebox" aria-label="Неделя, 29 август 2027">
+            <span class="datebox__side">Неделя</span>
+            <span class="datebox__day">29</span>
+            <span class="datebox__side">Август</span>
+          </div>
+          <p class="datebox__year">2027</p>
+          <p class="hero__place">ул. „Първа“ № 11, село Камен бряг</p>
+
+          <div class="countdown" id="countdown" aria-live="polite">
+            <div><b data-cd="d">000</b><small>дни</small></div>
+            <div><b data-cd="h">00</b><small>часа</small></div>
+            <div><b data-cd="m">00</b><small>мин</small></div>
+          </div>
+
+          <a href="#rsvp" class="btn btn--coral">Ще дойдеш ли?</a>
+
+          <img class="hero__flowers" src="images/art/flowers-meadow.webp" alt="" width="1000" height="912" />
+        </section>
+
+        <!-- ============ НЯМАМЕ ТЪРПЕНИЕ + ПРОГРАМА ============ -->
+        <section class="section" id="schedule">
+          <span class="bloom" aria-hidden="true"></span>
+          <h2 class="title reveal">Нямаме търпение<br><small>да празнуваме с вас</small></h2>
+
+          <figure class="film reveal">
+            <div class="film__frame">
+              <img src="images/couple-film.jpg" alt="Вихра и Деян на залез в планината" width="1600" height="1200" loading="lazy" />
+            </div>
+            <figcaption class="film__caption">Вихра &amp; Деян</figcaption>
+          </figure>
+
+          <div class="kumove reveal">
+            <p class="kumove__label">Ще кумуват</p>
+            <div class="kumove__pair">
+              <figure class="kum">
+                <div class="kum__photo photo" style="--img: url('images/nedelya.jpg'); --pos: 50% 25%"></div>
+                <figcaption>Неделя<br>Сярова</figcaption>
+              </figure>
+              <span class="kumove__and">и</span>
+              <figure class="kum">
+                <div class="kum__photo photo" style="--img: url('images/kaloyan.jpg')"><span>К</span></div>
+                <figcaption>Калоян<br>Фачиков</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <span class="bloom" aria-hidden="true"></span>
+          <h2 class="title reveal">Програма</h2>
+
+          <div class="day reveal">
+            <p class="day__label">Събота · 28 август</p>
+            <p class="day__note">Ще бъдем много заети да се подготвяме за следващия ден.</p>
+          </div>
+
+          <div class="day reveal">
+            <p class="day__label">Неделя · 29 август</p>
+            <ol class="timeline">
+              <li>
+                <time>16:00</time>
+                <div>
+                  <h3>Ритуал</h3>
+                  <p>На брега на морето.</p>
+                </div>
+              </li>
+              <li>
+                <time>18:00</time>
+                <div>
+                  <h3>Посрещане</h3>
+                  <p>В къщата, с шампанско.</p>
+                </div>
+              </li>
+              <li>
+                <time>19:00</time>
+                <div>
+                  <h3>Празнична вечеря</h3>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <button class="btn btn--ghost reveal" id="addToCalendar" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            Добави в календара
+          </button>
+        </section>
+
+        <!-- ============ ДРЕСКОД ============ -->
+        <section class="section" id="dresscode">
+          <span class="bloom" aria-hidden="true"></span>
+          <h2 class="title reveal">Дрескод</h2>
+          <div class="dress">
+            <div class="dress__item dress__item--pink reveal">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 6l-2 8 4 6-8 22h24l-8-22 4-6-2-8"/><path d="M18 6c2 3 10 3 12 0"/></svg>
+              <h3>Летни рокли и костюми</h3>
+            </div>
+            <div class="dress__item dress__item--green reveal">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 41h38"/><path d="M9 41c1-7 0-13-4-18M15 41c0-9 2-17 7-24M21 41c0-8-3-15-9-20M25 41c0-11 1-21-2-31M29 41c0-8 3-15 9-20M34 41c0-9-2-16-6-23M39 41c-1-7 0-13 4-18"/></svg>
+              <h3>Удобни обувки за трева</h3>
+            </div>
+          </div>
+          <p class="dress__note reveal"><span class="dress__flower" aria-hidden="true"></span>Всички ще се натокаме, нищо че сме в къщата!</p>
+        </section>
+
+        <!-- ============ МЯСТОТО ============ -->
+        <section class="section" id="place">
+          <span class="bloom" aria-hidden="true"></span>
+          <h2 class="title reveal">Мястото</h2>
+
+          <div class="venue reveal">
+            <img class="venue__flower" src="images/art/flower-blue.webp" alt="" width="220" height="235" loading="lazy" />
+            <h3>Камен бряг</h3>
+            <p class="venue__text">
+              Малко село на скалите над Черно море —
+              на около 15 минути от Каварна и около час и петнайсет от Варна.
+            </p>
+            <address>ул. „Първа“ № 11, с. Камен бряг, общ. Каварна</address>
+            <a class="btn btn--blue" href="https://maps.app.goo.gl/DJbTw8vDzwzVYfw69" target="_blank" rel="noopener">Отвори в картите</a>
+          </div>
+        </section>
+
+        <!-- ============ НАСТАНЯВАНЕ ============ -->
+        <section class="section" id="stay">
+          <span class="bloom" aria-hidden="true"></span>
+          <h2 class="title reveal">Настаняване</h2>
+          <p class="lead stay-intro reveal">Може да отседнете:</p>
+          <ul class="stay-options reveal">
+            <li><span class="dress__flower" aria-hidden="true"></span>в една от трите къщи за гости в Камен бряг</li>
+            <li><span class="dress__flower" aria-hidden="true"></span>на палатка в двора</li>
+          </ul>
+          <div class="notice reveal">
+            <p class="notice__label">Важно</p>
+            <p>При резервация кажете, че сте за <b>сватбата на Деян и Вихра</b>.</p>
+          </div>
+
+          <div class="stays">
+            <article class="stay reveal">
+              <div class="stay__photo photo" style="--img: url('images/loreta.jpg')"></div>
+              <div class="stay__body">
+                <span class="tag">Най-спретната</span>
+                <h3>Лорета</h3>
+                <p class="stay__meta">Къща за гости · Камен бряг</p>
+                <p>Може би най-спретната, но и с изисквания за тишина. Подходяща за семейства с деца.</p>
+                <a class="link" href="https://maps.app.goo.gl/JcBwWQdDE178oCrC8" target="_blank" rel="noopener">Виж на картата →</a>
+              </div>
+            </article>
+
+            <article class="stay reveal">
+              <div class="stay__photo photo" style="--img: url('images/mimoza.jpg')"></div>
+              <div class="stay__body">
+                <h3>Мимоза</h3>
+                <p class="stay__meta">Къща за гости · Камен бряг</p>
+                <a class="link" href="https://maps.app.goo.gl/U6X1j84atkar7Zjt8" target="_blank" rel="noopener">Виж на картата →</a>
+              </div>
+            </article>
+
+            <article class="stay reveal">
+              <div class="stay__photo photo" style="--img: url('images/vila-yayla.jpg')"></div>
+              <div class="stay__body">
+                <h3>Вила Яйла</h3>
+                <p class="stay__meta">Къща за гости · Камен бряг</p>
+                <a class="link" href="https://maps.app.goo.gl/shpSNKMX5eF2tTbL8" target="_blank" rel="noopener">Виж на картата →</a>
+              </div>
+            </article>
+
+            <article class="stay stay--tent reveal">
+              <div class="stay__photo photo" style="--img: url('images/tent.jpg'); background-position: 25% 80%"></div>
+              <div class="stay__body">
+                <span class="tag tag--green">За приключенци</span>
+                <h3>Палатка в двора</h3>
+                <p class="stay__meta">В двора на мястото</p>
+                <p>Искате да спите под звездите? Може да си опънете палатка в двора — просто <b>отбележете във формата</b>, че ще бъдете на палатка.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ============ ПОДАРЪЦИ ============ -->
+        <section class="section section--gift" id="gifts">
+          <img class="gift__flower gift__flower--l" src="images/art/flower-pink.webp" alt="" width="195" height="230" loading="lazy" />
+          <img class="gift__flower gift__flower--r" src="images/art/flower-orange.webp" alt="" width="150" height="150" loading="lazy" />
+          <h2 class="title reveal">Вашето присъствие<br><small>е най-големият подарък за нас</small></h2>
+          <p class="lead reveal">
+            Имаме си всичко, затова не се ангажирайте с големи подаръци.
+            Приятен разговор или просто вашата компания би означавала най-много за нас.
+          </p>
+        </section>
+
+        <!-- ============ ЩЕ ДОЙДЕШ ЛИ? ============ -->
+        <!-- Линкът към Google формата се слага на едно място: FORM_URL в script.js -->
+        <section class="section section--rsvp" id="rsvp">
+          <img class="rsvp__flowers" src="images/art/flowers-top.webp" alt="" width="1000" height="641" loading="lazy" />
+          <h2 class="title reveal">Ще дойдеш ли?</h2>
+          <p class="rsvp-deadline reveal">Очакваме вашия отговор до 30.01.2027</p>
+          <p class="rsvp-ask reveal">
+            Моля, попълни краткия формуляр — <b>дори и да не можеш да дойдеш</b>.
+            Така ще знаем със сигурност кого да очакваме.
+          </p>
+
+          <div class="rsvp-choice reveal" id="rsvpChoice">
+            <a class="btn btn--blue btn--block" id="rsvpYes" data-form href="#" target="_blank" rel="noopener">Да, ще дойда!</a>
+            <a class="btn btn--ghost btn--block" id="rsvpNo" data-form href="#" target="_blank" rel="noopener">За съжаление, не</a>
+          </div>
+
+          <div class="thanks" id="thanksYes" hidden>
+            <p class="thanks__big">Ура!</p>
+            <p>Формата се отвори в нов прозорец. Ако не се е отворила,
+              <a data-form href="#" target="_blank" rel="noopener" class="form-link">натисни тук</a>.</p>
+          </div>
+
+          <div class="thanks" id="thanksNo" hidden>
+            <p class="thanks__big">Ще ни липсваш</p>
+            <p>Благодарим ти, че ще ни кажеш! Формата се отвори в нов прозорец. Ако не се е отворила,
+              <a data-form href="#" target="_blank" rel="noopener" class="form-link">натисни тук</a>.</p>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span class="bloom" aria-hidden="true"></span>
+        <p class="footer__names">Вихра и Деян</p>
+        <p class="footer__date">29 · 08 · 2027</p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
